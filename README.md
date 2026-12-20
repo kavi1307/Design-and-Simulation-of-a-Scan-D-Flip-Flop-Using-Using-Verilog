@@ -1,4 +1,4 @@
-# Ex No: 10 - Design and Simulation of a Scan D Flip-Flop Using  Using Verilog
+ Ex No: 10 - Design and Simulation of a Scan D Flip-Flop Using  Using Verilog
 
 ## Aim
 The aim is to design and simulate a **Scan D Flip-Flop** using **Verilog HDL** and verify its functionality using **Synopsys VCS** for simulation.
@@ -143,13 +143,12 @@ endmodule
 ## Simulation Results
 
 ### Simulation Waveforms
+<img width="1919" height="1199" alt="727692847-c02983da-444d-49bd-9f66-e423983ebee5" src="https://github.com/user-attachments/assets/d5c7ad51-2760-49b1-894b-ae90c25719d7" />
 
-//Attach the simulatation waveform here
 
 
 ## Results
 Successfully designed the 3 bit LFSR using Verilog HDL.
 Simulated the design using Synopsys VCS and verified the output.
 Observed correct addition functionality for all test cases.
-
 
